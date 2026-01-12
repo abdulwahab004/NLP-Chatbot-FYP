@@ -1,0 +1,9 @@
+{
+  "id": "ad5ac1d3-20c0-42a0-8b70-3244c3738fe1",
+  "name": "FAQs",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": true
+}

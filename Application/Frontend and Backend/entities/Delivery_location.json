@@ -1,0 +1,9 @@
+{
+  "id": "279441c4-7286-4e71-ab52-39888bb8334e",
+  "name": "Delivery_location",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": true
+}

@@ -1,0 +1,9 @@
+{
+  "id": "15aa68eb-7fec-4fc9-b2cf-b8964e72687b",
+  "name": "Order_Status",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": true
+}

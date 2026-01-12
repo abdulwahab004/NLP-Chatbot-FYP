@@ -1,0 +1,31 @@
+[
+  {
+    "value": "loved",
+    "synonyms": [
+      "loved",
+      "😍"
+    ]
+  },
+  {
+    "value": "good",
+    "synonyms": [
+      "good",
+      "Good"
+    ]
+  },
+  {
+    "value": "okay",
+    "synonyms": [
+      "okay",
+      "ok",
+      "OKay"
+    ]
+  },
+  {
+    "value": "Bad",
+    "synonyms": [
+      "Bad",
+      "bad"
+    ]
+  }
+]

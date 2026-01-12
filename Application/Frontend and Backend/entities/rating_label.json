@@ -1,0 +1,9 @@
+{
+  "id": "224ad27d-8f18-4b8f-bd3c-a29a769d1380",
+  "name": "rating_label",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": true
+}

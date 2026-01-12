@@ -1,0 +1,58 @@
+{
+  "id": "957f2303-17d0-451d-8ef5-f245d9bc4749",
+  "name": "WELCOME",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "4",
+          "title": "",
+          "payload": {
+            "richContent": [
+              [
+                {
+                  "title": "Welcome to YumBot 🍽️",
+                  "subtitle": "Order food or reserve a table",
+                  "type": "info"
+                },
+                {
+                  "type": "chips",
+                  "options": [
+                    {
+                      "text": "Menu"
+                    },
+                    {
+                      "text": "Reserve Table"
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [
+    {
+      "name": "WELCOME"
+    }
+  ],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

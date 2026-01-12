@@ -1,0 +1,71 @@
+[
+  {
+    "id": "7c4e17e5-50a7-4268-bddb-1e9c5dbdf187",
+    "data": [
+      {
+        "text": "I want to ",
+        "userDefined": false
+      },
+      {
+        "text": "cancel",
+        "meta": "@Order_Status",
+        "alias": "order_status",
+        "userDefined": true
+      },
+      {
+        "text": " my order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c8db7510-4971-4b5f-aa36-fda4251d1541",
+    "data": [
+      {
+        "text": "I ",
+        "userDefined": false
+      },
+      {
+        "text": "don\u0027t",
+        "meta": "@Order_Status",
+        "alias": "order_status",
+        "userDefined": true
+      },
+      {
+        "text": " want to take my order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "2b4b3442-d5dd-40f4-88cd-69a3e0741bc9",
+    "data": [
+      {
+        "text": "Please ",
+        "userDefined": false
+      },
+      {
+        "text": "cancel",
+        "meta": "@Order_Status",
+        "alias": "order_status",
+        "userDefined": true
+      },
+      {
+        "text": " my order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

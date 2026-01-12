@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to YumBot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <img src="images/Food AI Agent Logo.png" alt="Logo" class="logo-img">
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </nav>
+
+      <a href="login.html" class="reservation-btn">Login</a>
+    </div>
+  </header>
+
+  <!-- Hero Section (Top section with bold intro) -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <h1>Order Food Instantly with AI-Powered YumBot</h1>
+          <p class="hero-sub">Chat with our smart AI food assistant and place your order in seconds — no apps, no waiting, just great food delivered fast.</p>
+
+          <div class="hero-badges" aria-hidden="true">
+            <span class="badge">Fast Ordering ⚡</span>
+            <span class="badge">AI Chat Experience 🤖</span>
+            <span class="badge">Fresh & Delicious Meals 🍽️</span>
+          </div>
+
+          <div class="cta-row">
+            <button class="order-now-btn">Start Ordering</button>
+            <button class="secondary-btn">Explore Menu</button>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <img src="images/hero section.png" alt="Burger" class="hero-img">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Categories Section (like Menu categories or type of food) -->
+  <section id="categories" class="categories">
+    <div class="container">
+      <h2>Choose Your Favorite</h2>
+      <div class="category-cards">
+      <div class="category-card">
+        <img src="images/Burgers.jpg" alt="Burgers">
+        <h3>Burgers</h3>
+      </div>
+      <div class="category-card">
+        <img src="images/Pizza.jpg" alt="Pizza">
+        <h3>Pizza</h3>
+      </div>
+      <div class="category-card">
+        <img src="images/Desserts.jpg" alt="Dessert">
+        <h3>Desserts</h3>
+      </div>
+      <div class="category-card">
+        <img src="images/Drinks.jpg" alt="Drinks">
+        <h3>Drinks</h3>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <h2>Our Menu</h2>
+      <div id="menuGrid" class="menu-grid">
+        <!-- Menu items will be rendered here by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Panel (hidden by default, shows when user opens cart) -->
+  <aside id="cartPanel" class="layout-with-cart cart-panel" style="display: none;">
+    <div class="container">
+      <h3>Your Cart</h3>
+      <ul id="cartItems" class="cart-items">
+        <!-- Items will be populated by JS -->
+      </ul>
+      <div class="cart-footer">
+        <div class="cart-total">Total: <span id="cartTotal">PKR 0</span></div>
+        <div class="cart-actions">
+          <button id="viewCartBtnInline" class="view-cart-btn">View Cart</button>
+          <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Bottom Cart Summary (appears when items are in cart) -->
+  <div id="bottomCart" class="bottom-cart hidden">
+    <div class="container bottom-cart-inner">
+      <button id="bottomCartToggle" class="bottomCart-toggle bottom-cart-toggle">
+        <strong id="bottomCartCount">0</strong> items — <span id="bottomCartTotal">PKR 0</span>
+        <span class="chev">🛒</span>
+      </button>
+      <div id="bottomCartPreview" class="bottom-cart-preview">
+        <ul id="bottomCartItems" class="bottom-cart-list"></ul>
+        <div class="bottom-cart-actions">
+          <button id="viewCartBtn" class="view-cart-btn">View Cart</button>
+          <button id="checkoutBtnBottom" class="checkout-btn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Order Area (right-bottom chat placeholder) -->
+  <div id="orderArea" class="order-area" aria-hidden="true">
+    <div class="order-area-header">
+      <strong>Order / Chat</strong>
+      <button id="orderCloseBtn" class="order-close-btn" aria-label="Close">×</button>
+    </div>
+    <div id="orderAreaBody" class="order-area-body" tabindex="-1">
+      <p style="color: #666; font-size: 0.95rem; margin:0">DialogFlow widget placeholder — will be embedded here.</p>
+    </div>
+  </div>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2026 Food Ordering with YumBot. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="YumBot"
+  agent-id="425679bd-f7e5-4c9c-8050-af80671c9101"
+  language-code="en"
+></df-messenger>
+
+</body>
+</html>

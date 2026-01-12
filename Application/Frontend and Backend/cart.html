@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart - YumBot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <img src="images/Food AI Agent Logo.png" alt="Logo" class="logo-img">
+      </div>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#categories">Categories</a></li>
+          <li><a href="index.html#menu">Our Menu</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </nav>
+      <a href="login.html" class="reservation-btn">Login Here</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 36px 20px;">
+    <section class="menu-section">
+      <h2>Your Cart</h2>
+      <aside id="cartPanel" class="layout-with-cart cart-panel" style="display: block;">
+        <div class="container">
+          <ul id="cartItems" class="cart-items">
+            <!-- popluated by script.js -->
+          </ul>
+          <div class="cart-footer">
+            <div class="cart-total">Total: <span id="cartTotal">PKR 0</span></div>
+            <div class="cart-actions">
+              <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Food Ordering with AI Agent. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

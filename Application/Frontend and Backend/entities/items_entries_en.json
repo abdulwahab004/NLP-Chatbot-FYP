@@ -1,0 +1,85 @@
+[
+  {
+    "value": "Biryani",
+    "synonyms": [
+      "Biryani",
+      "Rice",
+      "Chawal",
+      "Pulao"
+    ]
+  },
+  {
+    "value": "Zinger Burger",
+    "synonyms": [
+      "Zinger Burger",
+      "zinger",
+      "spicy burger",
+      "burger",
+      "chicken zinger burger"
+    ]
+  },
+  {
+    "value": "French Fries",
+    "synonyms": [
+      "Loaded Fries",
+      "Fries French",
+      "Fries with cheese",
+      "fries",
+      "French Fries"
+    ]
+  },
+  {
+    "value": "Murg Karahi",
+    "synonyms": [
+      "Murg Karahi",
+      "Karahi Chicken",
+      "Desi Karahi",
+      "Chicken Karahi",
+      "Karahi"
+    ]
+  },
+  {
+    "value": "Ice Cream Shake",
+    "synonyms": [
+      "Milkshake",
+      "Shake",
+      "Fresh Strawberry Milkshake",
+      "Milk",
+      "Ice Cream Shake",
+      "shake with cream"
+    ]
+  },
+  {
+    "value": "Ice Cream",
+    "synonyms": [
+      "Ice Cream",
+      "Cream",
+      "Ice",
+      "Ice Scoop",
+      "Ice Cream Chocolate",
+      "Dessert",
+      "Ice Cream Vanilla",
+      "Ice Cream Strawberry"
+    ]
+  },
+  {
+    "value": "Masala Maccoroni",
+    "synonyms": [
+      "Pasta",
+      "Masala",
+      "Maccoroni",
+      "Elbow Pasta",
+      "Masala Maccoroni"
+    ]
+  },
+  {
+    "value": "Fajita Pizza",
+    "synonyms": [
+      "Fajita Pizza",
+      "pizza",
+      "Pizza",
+      "Fajita",
+      "chicken pizza"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ae618ef0-5603-434c-a557-2a4563f9294b",
+    "data": [
+      {
+        "text": "Menu",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

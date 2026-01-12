@@ -1,0 +1,64 @@
+{
+  "id": "a774a94f-1bbd-4d6f-bb1e-40cab0d3bf27",
+  "name": "FEEDBACK_START",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "selected-category",
+          "lifespan": 5
+        },
+        {
+          "name": "awaiting_feedback",
+          "lifespan": 2
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "4",
+          "title": "",
+          "payload": {
+            "richContent": [
+              [
+                {
+                  "options": [
+                    {
+                      "text": "Loved it 😍"
+                    },
+                    {
+                      "text": "Good ❤️"
+                    },
+                    {
+                      "text": "Okay 🙂"
+                    },
+                    {
+                      "text": "Not Staisfied 👎🏻"
+                    }
+                  ],
+                  "type": "chips"
+                }
+              ]
+            ]
+          },
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

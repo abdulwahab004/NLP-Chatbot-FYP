@@ -1,0 +1,91 @@
+{
+  "id": "b084bd30-0664-47d5-8b80-be23b5796db7",
+  "name": "ORDER",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "ORDER",
+      "affectedContexts": [
+        {
+          "name": "order-followup",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "6cdad29e-baab-4a38-8c31-500382a7902f",
+          "name": "quantity",
+          "required": true,
+          "dataType": "@sys.any",
+          "value": "$quantity",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "70c52990-aea7-4f2d-b05d-586981594533",
+          "name": "delivery_location",
+          "required": true,
+          "dataType": "@Delivery_location",
+          "value": "$delivery_location",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "c7af5382-d060-4787-8cc0-2bb91491279b",
+          "name": "email",
+          "required": true,
+          "dataType": "@sys.email",
+          "value": "$email",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "To complete your Order, tell us your email address ?"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "865302d4-9fa0-4565-b7c8-5de3009466c1",
+          "name": "items",
+          "required": true,
+          "dataType": "@items",
+          "value": "$items",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

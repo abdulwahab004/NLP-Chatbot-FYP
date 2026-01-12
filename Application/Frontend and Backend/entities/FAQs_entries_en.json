@@ -1,0 +1,29 @@
+[
+  {
+    "value": "Restaurant timing",
+    "synonyms": [
+      "Restaurant timing",
+      "opening hours",
+      "closing hours",
+      "timing"
+    ]
+  },
+  {
+    "value": "Delivery Policy",
+    "synonyms": [
+      "Delivery",
+      "Delivery plicy",
+      "delivery details",
+      "home delivery",
+      "delivery time"
+    ]
+  },
+  {
+    "value": "Refund policy",
+    "synonyms": [
+      "Refund policy",
+      "return",
+      "refund"
+    ]
+  }
+]

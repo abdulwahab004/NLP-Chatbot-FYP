@@ -1,0 +1,49 @@
+{
+  "id": "81663834-f0d5-4b64-a1b0-45edf5b0f4f3",
+  "name": "LOCATIONS",
+  "auto": true,
+  "contexts": [
+    "order-followup"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "3f265b45-1083-4d0a-a7a5-0b5a548b0039",
+          "name": "delivery_location",
+          "required": true,
+          "dataType": "@Delivery_location",
+          "value": "$delivery_location",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

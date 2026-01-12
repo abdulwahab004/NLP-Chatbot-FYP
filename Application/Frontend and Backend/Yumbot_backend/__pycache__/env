@@ -1,0 +1,17 @@
+# ---------- MySQL ----------
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=""
+DB_NAME=yumbot
+DB_PORT=3306
+
+# ---------- SMTP (Gmail) ----------
+# Gmail SMTP
+
+EMAIL_ADDRESS = "abdulwahabmayo004@gmail.com"
+EMAIL_PASSWORD = "iyhaplspqkusdagy"
+SMTP_SERVER = "smtp.gmail.com"
+SMTP_PORT = 587
+
+# ---------- App ----------
+OTP_EXP_MINUTES=5

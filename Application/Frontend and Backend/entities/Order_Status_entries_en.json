@@ -1,0 +1,36 @@
+[
+  {
+    "value": "Processing",
+    "synonyms": [
+      "Processing",
+      "procesing",
+      "processsing",
+      "preparing"
+    ]
+  },
+  {
+    "value": "Shipped",
+    "synonyms": [
+      "Shipped",
+      "shipped",
+      "dispatched"
+    ]
+  },
+  {
+    "value": "Delivered",
+    "synonyms": [
+      "Delivered",
+      "delivered",
+      "received"
+    ]
+  },
+  {
+    "value": "Cancelled",
+    "synonyms": [
+      "Cancelled",
+      "cancelled",
+      "canceled",
+      "Cancel"
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "id": "68424b52-65af-4e7a-98fa-4b8507b1c7d6",
+  "name": "MENU_CARD",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "selected-category",
+          "lifespan": 5
+        },
+        {
+          "name": "awaiting_food_selection",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "1234e7a8-6996-4f1b-9a1e-2c792b22bb88",
+          "name": "items",
+          "required": false,
+          "dataType": "@items",
+          "value": "$items",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        },
+        {
+          "type": "4",
+          "title": "",
+          "payload": {
+            "richContent": [
+              [
+                {
+                  "subtitle": "😋",
+                  "title": "Please select an item",
+                  "type": "info"
+                },
+                {
+                  "title": "Biryani",
+                  "type": "list"
+                },
+                {
+                  "title": "Fajita Pizza",
+                  "type": "list"
+                },
+                {
+                  "type": "list",
+                  "title": "Zinger Burger"
+                },
+                {
+                  "title": "French Fries",
+                  "type": "list"
+                },
+                {
+                  "type": "list",
+                  "title": "Murg Karahi"
+                },
+                {
+                  "title": "Masala Maccoroni",
+                  "type": "list"
+                }
+              ]
+            ]
+          },
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

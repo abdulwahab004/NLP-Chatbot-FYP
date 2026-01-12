@@ -1,0 +1,19 @@
+[
+  {
+    "value": "Available",
+    "synonyms": [
+      "available",
+      "in stock",
+      "yes available"
+    ]
+  },
+  {
+    "value": "Out of stock",
+    "synonyms": [
+      "out of stock",
+      "unavailable",
+      "not available",
+      "not in stock"
+    ]
+  }
+]

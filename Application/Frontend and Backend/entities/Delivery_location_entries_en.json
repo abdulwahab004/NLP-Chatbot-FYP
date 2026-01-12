@@ -1,0 +1,25 @@
+[
+  {
+    "value": "Lahore",
+    "synonyms": [
+      "Lahore",
+      "lahore",
+      "Walton",
+      "walton"
+    ]
+  },
+  {
+    "value": "Islamabad",
+    "synonyms": [
+      "Islamabad",
+      "islamabad"
+    ]
+  },
+  {
+    "value": "Karachi",
+    "synonyms": [
+      "Karachi",
+      "karachi"
+    ]
+  }
+]

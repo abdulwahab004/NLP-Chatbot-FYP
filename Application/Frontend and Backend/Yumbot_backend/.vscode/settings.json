@@ -1,0 +1,9 @@
+{
+  "SECRET_KEY": "jmfn dvug kahk kurq",
+  "MAIL_SERVER": "smtp.gmail.com",
+  "MAIL_PORT": 587,
+  "MAIL_USERNAME": "kinza.ali009988@gmail.com",
+  "MAIL_PASSWORD": "Kinza#2233",
+  "MAIL_USE_TLS": true,
+  "MAIL_USE_SSL": false
+}

@@ -1,0 +1,9 @@
+{
+  "id": "49e17acc-3e00-46b1-8bc6-00482419adc7",
+  "name": "sys.email",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

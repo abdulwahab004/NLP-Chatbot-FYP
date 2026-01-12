@@ -1,0 +1,9 @@
+{
+  "id": "8ea6204d-adc0-4cd4-af04-d38d9536abfc",
+  "name": "quantity",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

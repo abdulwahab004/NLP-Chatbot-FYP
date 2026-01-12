@@ -1,0 +1,62 @@
+[
+  {
+    "id": "a0708094-6337-4e70-8a7f-ed942d8ae7b1",
+    "data": [
+      {
+        "text": "Walton",
+        "meta": "@Delivery_location",
+        "alias": "delivery_location",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "4230c01c-d07a-4fbc-95a8-a4a8b665fa11",
+    "data": [
+      {
+        "text": "Karachi",
+        "meta": "@Delivery_location",
+        "alias": "delivery_location",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "4a46db32-3c32-4d21-99f9-9853b08c1411",
+    "data": [
+      {
+        "text": "Lahore",
+        "meta": "@Delivery_location",
+        "alias": "delivery_location",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "2415ffcc-7432-428a-8362-24e05adb234f",
+    "data": [
+      {
+        "text": "Islamabad",
+        "meta": "@Delivery_location",
+        "alias": "delivery_location",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

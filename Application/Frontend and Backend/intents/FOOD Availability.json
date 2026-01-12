@@ -1,0 +1,57 @@
+{
+  "id": "af576680-fb5f-4c5e-b935-eb9a57807b7d",
+  "name": "FOOD Availability",
+  "auto": true,
+  "contexts": [
+    "awaiting_food_selection"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "order-followup",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "9a1debe3-cc84-4902-bc32-a3004009083a",
+          "name": "items",
+          "required": true,
+          "dataType": "@items",
+          "value": "$items",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "Please specify your order, how many $items you want? (Example: 3 Zinger Burgers at Lahore)"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f929f733-de40-4ddf-bda2-dcd3b6ee8adf",
+    "data": [
+      {
+        "text": "Loved It 😍",
+        "meta": "@sys.any",
+        "alias": "rating_label",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c6a03615-0c10-4082-98cd-9900dcee8296",
+    "data": [
+      {
+        "text": "Not Satisfied 👎🏻",
+        "meta": "@sys.any",
+        "alias": "rating_label",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "27fe5dc3-55b3-475a-93c5-40dd31e0121a",
+    "data": [
+      {
+        "text": "Okay 🙂",
+        "meta": "@sys.any",
+        "alias": "rating_label",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "70c7ff18-6781-4b1a-a1dc-3bad380e7e6f",
+    "data": [
+      {
+        "text": "Good ❤️",
+        "meta": "@sys.any",
+        "alias": "rating_label",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

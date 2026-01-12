@@ -1,0 +1,9 @@
+{
+  "id": "fe43d889-0b62-4724-922f-9cf827e024e7",
+  "name": "reservation",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": true
+}

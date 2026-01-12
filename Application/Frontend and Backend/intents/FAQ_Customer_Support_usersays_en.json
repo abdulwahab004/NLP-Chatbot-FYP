@@ -1,0 +1,93 @@
+[
+  {
+    "id": "441797a2-44f6-4519-952e-4718277ef37c",
+    "data": [
+      {
+        "text": "how to contact customer support",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ce84db6b-5530-420d-b1b9-fa0712c857d6",
+    "data": [
+      {
+        "text": "I need more information",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 1,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "9c1e18f2-50f9-410d-b617-b840f1dfd29a",
+    "data": [
+      {
+        "text": "I want to complain",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "90235564-3b81-4246-bd3c-172248af009e",
+    "data": [
+      {
+        "text": "I need assistance",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "bd7911e0-f295-460f-93eb-e6623976d8d3",
+    "data": [
+      {
+        "text": "I need help",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "0cbba006-18a2-4782-957f-22be21eebce0",
+    "data": [
+      {
+        "text": "Can you deliver food at home?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "1043ac81-0c6e-4cef-b320-11babd8a55aa",
+    "data": [
+      {
+        "text": "what are the restaurant timing?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 2,
+    "lang": "en",
+    "updated": 0
+  }
+]

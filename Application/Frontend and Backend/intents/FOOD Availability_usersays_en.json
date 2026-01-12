@@ -1,0 +1,222 @@
+[
+  {
+    "id": "bf382f1a-a79c-475b-8c09-2a8909a7a482",
+    "data": [
+      {
+        "text": "Fajita Pizza",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "e358e0c7-11af-4a4f-8839-9aa490662b31",
+    "data": [
+      {
+        "text": "Zinger Burger",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "249c70c0-c029-4e82-bb53-30728604ad07",
+    "data": [
+      {
+        "text": "Masala Maccoroni",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "b9bf9874-8145-40c2-a4e7-cfd2c6ffdb6d",
+    "data": [
+      {
+        "text": "I want ",
+        "userDefined": false
+      },
+      {
+        "text": "Murg Karahi",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c37bf92a-cac5-4bdc-85a0-84e18d6bf325",
+    "data": [
+      {
+        "text": "I want ",
+        "userDefined": false
+      },
+      {
+        "text": "Fajita Pizza",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ceba010e-0f2f-42fe-b875-1f22eead887a",
+    "data": [
+      {
+        "text": "I want ",
+        "userDefined": false
+      },
+      {
+        "text": "Zinger Burger",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "f83b4c37-5def-412d-8636-a9f400712eaf",
+    "data": [
+      {
+        "text": "I want ",
+        "userDefined": false
+      },
+      {
+        "text": "Masala Maccoroni",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "801d7dbc-57e5-4506-8e45-e07021eed177",
+    "data": [
+      {
+        "text": "I want ",
+        "userDefined": false
+      },
+      {
+        "text": "biryani",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "019feb5d-2cd7-401f-bfb6-1ace5ea26def",
+    "data": [
+      {
+        "text": "Do you have ",
+        "userDefined": false
+      },
+      {
+        "text": "biryani",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "6572d375-2b98-426d-96e3-6fd13a17b3e8",
+    "data": [
+      {
+        "text": "Is ",
+        "userDefined": false
+      },
+      {
+        "text": "biryani",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      },
+      {
+        "text": " available?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "0bb2e552-20c3-4a77-a02f-6f556126364b",
+    "data": [
+      {
+        "text": "Biryani",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "b685d4bb-aa5c-4f54-b9f1-a5fdffb746ba",
+    "data": [
+      {
+        "text": "I want to order ",
+        "userDefined": false
+      },
+      {
+        "text": "Biryani",
+        "meta": "@items",
+        "alias": "items",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

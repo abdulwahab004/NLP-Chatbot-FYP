@@ -1,0 +1,9 @@
+{
+  "id": "4638a59f-4888-4bd6-80a0-6db879337c8f",
+  "name": "Availability",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": true
+}
